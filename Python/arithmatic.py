@@ -1,0 +1,8 @@
+a = int(input("Enter a number:"))
+b = int(input("Enter another number:"))
+print("We are performing arithmatic operations:")
+print("Adding",a,"+",b,"=",a+b)
+print("Subtracting",a,"-",b,"=",a-b)
+print("Multiplying",a,"*",b,"=",a*b)
+print("Dividing",a,"/",b,"=",a/b)
+print("Modulus",a,"%",b,"=",a%b)
