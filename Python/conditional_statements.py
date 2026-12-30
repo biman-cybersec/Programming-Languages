@@ -3,6 +3,7 @@ number2 = int(input("Enter second number :"))
 number3 = int(input("Enter third number :"))
 
 # this is the program done to demonstrate the working of the conditional statement.
+# if-elif-else ladder conditional statement is used to do the comparison. 
 
 if (number>number2 or number>number3):
     print(number," is the greatest number among ",number2,", ",number3)
